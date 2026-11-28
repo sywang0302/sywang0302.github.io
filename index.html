@@ -1,15 +1,17 @@
 <!doctype html>
-<html lang="en">
+<!-- Layout adapted from AcademicPages and Minimal Mistakes (see LICENSE). -->
+<html lang="en" id="top">
 <head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-889Q54ZMXR"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-889Q54ZMXR');</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f7f6f2">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Shouyi Wang is a Ph.D. student in astronomy at Peking University studying extragalactic X-ray astronomy and black-hole accretion.">
   <title>Shouyi Wang | X-ray Astronomy</title>
-  <meta name="description" content="Shouyi Wang is a doctoral student in astronomy at Peking University studying extragalactic X-ray astronomy and black-hole accretion.">
+  <link rel="canonical" href="https://sywang0302.github.io/">
   <link rel="stylesheet" href="style.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-889Q54ZMXR"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-889Q54ZMXR');</script>
+  <script src="script.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -18,201 +20,68 @@
     "alternateName": "王守一",
     "url": "https://sywang0302.github.io/",
     "email": "mailto:sywang0302@gmail.com",
-    "affiliation": {"@type": "CollegeOrUniversity", "name": "Peking University"},
-    "sameAs": ["https://github.com/sywang0302", "https://orcid.org/0009-0003-1260-4143"]
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Peking University"
+    },
+    "sameAs": [
+      "https://github.com/sywang0302",
+      "https://orcid.org/0009-0003-1260-4143"
+    ]
   }
   </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="site-name" href="#top" aria-label="Shouyi Wang, home">Shouyi Wang</a>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-        <a href="#education">Education</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
-        <a href="#awards">Awards</a>
-        <a href="Shouyi_CV.pdf" target="_blank" rel="noopener">CV</a>
-      </nav>
-    </div>
+  <header class="masthead">
+    <nav class="site-container site-nav" aria-label="Primary navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">About</a></li>
+        <li><a href="publications/index.html">Publications</a></li>
+        <li><a href="research/index.html">Research</a></li>
+        <li><a href="code_data/index.html">Code/Data</a></li>
+        <li><a href="cv/index.html">CV</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main">
-    <section id="top" class="intro shell" aria-labelledby="intro-title">
-      <div class="intro-main">
-        <p class="role">Doctoral Student in Astronomy · Peking University</p>
-        <h1 id="intro-title">Shouyi Wang <span lang="zh-Hans">王守一</span></h1>
-        <div class="primary-links" aria-label="Contact and academic profiles">
-          <a href="mailto:sywang0302@gmail.com">Email</a>
-          <a href="Shouyi_CV.pdf" target="_blank" rel="noopener">Curriculum Vitae</a>
-          <a href="https://ui.adsabs.harvard.edu/public-libraries/SJ2ZT-XXR2WAMwZDijxqOg" target="_blank" rel="noopener">NASA ADS</a>
-          <a href="https://orcid.org/0009-0003-1260-4143" target="_blank" rel="noopener">ORCID</a>
-          <a href="https://github.com/sywang0302" target="_blank" rel="noopener">GitHub</a>
-        </div>
+  <div class="site-container site-layout">
+    <aside class="author" aria-label="Shouyi Wang’s profile">
+      <img class="author-photo" src="profile.jpg" width="354" height="472" alt="Portrait of Shouyi Wang">
+      <div class="author-bio">
+        <p class="author-name">Shouyi Wang <span lang="zh-Hans">王守一</span></p>
+        <p>Ph.D. Student in Astronomy<br>Peking University</p>
       </div>
+      <ul class="author-links">
+        <li class="author-location">Beijing, China</li>
+        <li><a href="mailto:sywang0302@gmail.com">Email</a></li>
+        <li><a href="https://ui.adsabs.harvard.edu/public-libraries/SJ2ZT-XXR2WAMwZDijxqOg">NASA ADS</a></li>
+        <li><a href="https://orcid.org/0009-0003-1260-4143">ORCID</a></li>
+        <li><a href="https://github.com/sywang0302">GitHub</a></li>
+      </ul>
+    </aside>
 
-      <aside class="intro-aside" aria-label="Profile">
-        <figure class="profile-photo">
-          <img src="profile.jpg" width="354" height="472" alt="Portrait of Shouyi Wang" fetchpriority="high">
-        </figure>
-        <dl class="intro-meta">
-          <div><dt>Based in</dt><dd>Beijing, China</dd></div>
-          <div><dt>Advisor</dt><dd>Prof. Xue-Bing Wu</dd></div>
-          <div><dt>Field</dt><dd>Extragalactic X-ray astronomy</dd></div>
-        </dl>
-      </aside>
-    </section>
-
-    <section id="about" class="section shell" aria-labelledby="about-title">
-      <header class="section-heading"><h2 id="about-title">About</h2></header>
-      <div class="section-content prose">
-        <p>I am a Ph.D. student in astronomy at Peking University. My research uses X-ray and multi-wavelength observations to understand how black holes accrete matter, how gas and dust obscure active galactic nuclei, and how these systems vary over time.</p>
+    <main id="main" class="page" tabindex="-1">
+      <section id="about" aria-labelledby="about-title">
+        <h1 id="about-title">Hello!</h1>
+        <p>My name is Shouyi Wang (<span lang="zh-Hans">王守一</span>). I am a Ph.D. student in astronomy at Peking University, advised by Prof. Xue-Bing Wu.</p>
+        <p>I use X-ray and multi-wavelength observations to study how black holes accrete matter, how gas and dust obscure active galactic nuclei, and how these systems vary over time. My work includes deep Chandra surveys, obscured active galactic nuclei, and the search for accreting black holes in the early Universe.</p>
         <p>I received my B.S. in Astronomy from Nanjing University in 2025. In 2024, I was a visiting research student at Pennsylvania State University, advised by Prof. W. Niel Brandt and Prof. Bin Luo.</p>
-      </div>
-    </section>
+        <p><a href="research/index.html">My research</a> and <a href="publications/index.html">publication list</a> describe these projects in more detail.</p>
+      </section>
+      <section id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>Department of Astronomy, Peking University<br>
+          <a href="mailto:sywang0302@gmail.com">sywang0302@gmail.com</a></p>
+      </section>
+    </main>
+  </div>
 
-    <section id="education" class="section shell" aria-labelledby="education-title">
-      <header class="section-heading"><h2 id="education-title">Education</h2></header>
-      <div class="section-content">
-        <ol class="timeline-list education-list">
-          <li><time>2025–present</time><div><h3>Ph.D. Student in Astronomy</h3><p>Peking University · Advisor: Prof. Xue-Bing Wu</p></div></li>
-          <li><time>2021–2025</time><div><h3>B.S. in Astronomy</h3><p>Nanjing University · Thesis advisors: Feige Wang and Prof. Bin Luo</p></div></li>
-          <li><time>2024</time><div><h3>Visiting Research Student</h3><p>Pennsylvania State University · Prof. W. Niel Brandt and Prof. Bin Luo</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="research" class="section shell" aria-labelledby="research-title">
-      <header class="section-heading"><h2 id="research-title">Research</h2></header>
-      <div class="section-content research-grid">
-        <article><h3>Extragalactic X-ray astronomy</h3></article>
-        <article><h3>Black-hole accretion, obscuration, and variability</h3></article>
-        <article><h3>Deep and wide-field X-ray surveys</h3></article>
-      </div>
-    </section>
-
-    <section id="publications" class="section shell" aria-labelledby="publications-title">
-      <header class="section-heading">
-        <h2 id="publications-title">Publications</h2>
-        <a class="heading-link" href="https://ui.adsabs.harvard.edu/public-libraries/SJ2ZT-XXR2WAMwZDijxqOg" target="_blank" rel="noopener">Full record on ADS</a>
-      </header>
-      <div class="section-content">
-        <h3 class="group-title">First-author articles</h3>
-        <ol class="publication-list">
-          <li class="publication featured-publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>ApJ 1003, 172</span></div>
-            <div class="pub-copy"><h3>A Rare Eddington-Limited, Heavily Obscured Low-Mass Active Galactic Nucleus Likely Triggered by a Galaxy Merger</h3><p><strong>Shouyi Wang</strong>, Fan Zou, Chang-Hao Chen, et al.</p><div class="pub-links"><a href="https://arxiv.org/abs/2604.26743" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026ApJ..1003..172W" target="_blank" rel="noopener">ADS</a><a href="https://doi.org/10.3847/1538-4357/ae6779" target="_blank" rel="noopener">DOI</a></div></div>
-          </li>
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>ApJ, accepted</span></div>
-            <div class="pub-copy"><h3>Deep X-ray View of a Distant Protocluster Anchored by a Quasar at z=6.63: No Evidence for Enhanced X-ray AGN Activity</h3><p><strong>Shouyi Wang</strong>, Feige Wang, Jinyi Yang, et al.</p><div class="pub-links"><a href="https://arxiv.org/abs/2610.19317" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv261019317W" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>Submitted to ApJS</span></div>
-            <div class="pub-copy"><h3>Chandra Lensing-cluster Ultradeep Extragalactic Survey (CLUES) I: A 2 Ms Point-Source Catalog of the Abell 2744 Field</h3><p><strong>Shouyi Wang</strong>, Fan Zou, Elena Gallo, et al.</p><div class="pub-links"><a href="https://arxiv.org/abs/2609.17673" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260917673W" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2024">2024</time><span>ApJ 974, 2</span></div>
-            <div class="pub-copy"><h3>The Remarkable X-Ray Spectra and Variability of the Ultraluminous Weak-Line Quasar SDSS J1521+5202</h3><p><strong>Shouyi Wang</strong>, W. N. Brandt, Bin Luo, et al.</p><div class="pub-links"><a href="https://doi.org/10.3847/1538-4357/ad7589" target="_blank" rel="noopener">DOI</a><a href="https://ui.adsabs.harvard.edu/abs/2024ApJ...974....2W" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-        </ol>
-
-        <h3 class="group-title group-title-secondary">Contributing-author papers</h3>
-        <ol class="publication-list compact-list">
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>Submitted to A&amp;A</span></div>
-            <div class="pub-copy"><h3>PRISMS. GHZ1. A standard tale of galaxy evolution with atypical ionizing conditions at z=9.878</h3><p>Borja Pérez-Díaz, Marco Castellano, Javier Álvarez-Márquez, et al., including <strong>Shouyi Wang</strong></p><div class="pub-links"><a href="https://arxiv.org/abs/2609.14574" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260914574P" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>Submitted</span></div>
-            <div class="pub-copy"><h3>An emerging baryon cycle in a galaxy 500 million years after the Big Bang</h3><p>Shengzhe Wang, Xin Wang, Hang Zhou, et al., including <strong>Shouyi Wang</strong></p><div class="pub-links"><a href="https://arxiv.org/abs/2608.09813" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260809813W" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-          <li class="publication">
-            <div class="pub-meta"><time datetime="2026">2026</time><span>ApJ, in press</span></div>
-            <div class="pub-copy"><h3>Revisiting the Claim for a Direct-Collapse Black Hole in UHZ1 at z = 10.05</h3><p>Fan Zou, Elena Gallo, Zihao Zuo, et al., including <strong>Shouyi Wang</strong></p><div class="pub-links"><a href="https://arxiv.org/abs/2603.24893" target="_blank" rel="noopener">arXiv</a><a href="https://ui.adsabs.harvard.edu/abs/2026arXiv260324893Z" target="_blank" rel="noopener">ADS</a></div></div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="experience" class="section shell" aria-labelledby="experience-title">
-      <header class="section-heading"><h2 id="experience-title">Experience</h2></header>
-      <div class="section-content split-layout">
-        <div>
-          <h3 class="group-title">Selected proposals</h3>
-          <ol class="proposal-list">
-            <li class="priority-item"><span>PI · Einstein Probe Cycle 3 · 60 ks</span><h3>X-Ray Characterization of DESI-Discovered Intermediate-Mass Black Hole Candidates</h3></li>
-            <li><span>Co-I · XMM-Newton AO25</span><h3>An XMM Legacy Survey of JWST ASPIRE Quasars</h3></li>
-            <li><span>Co-I · JWST Cycle 5</span><h3>Growing the Most Distant Radio-Loud Quasars in the Structure Formation Paradigm</h3></li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="group-title">Observing experience</h3>
-          <ol class="proposal-list observing-list">
-            <li><span>1 night · 6.5 m</span><h3>Magellan Baade Telescope</h3><p>LLAMAS</p></li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="section-content talks-block">
-        <h3 class="group-title">Talks and posters</h3>
-        <ol class="talk-list">
-          <li><time datetime="2026-10">Oct 2026</time><span>2026 Annual Meeting of the Chinese Astronomical Society</span><em>Talk</em></li>
-          <li><time datetime="2026-05">May 2026</time><span>The 28th Guo Shoujing Academic Symposium</span><em>Talk</em></li>
-          <li><time datetime="2026-01">Jan 2026</time><span>The Third Shen Kuo Academic Symposium</span><em>Poster</em></li>
-          <li><time datetime="2024-12">Dec 2024</time><span>25 Years of Chandra Science Symposium</span><em>Poster</em></li>
-          <li><time datetime="2024-11">Nov 2024</time><span>Annual Meeting of the Chinese Astronomical Society</span><em>Poster</em></li>
-          <li><time datetime="2024-10">Oct 2024</time><span>USTC Department of Astronomy Journal Club</span><em>Invited talk</em></li>
-          <li><time datetime="2024-09">Sep 2024</time><span>PKU Department of Astronomy Undergraduate Astronomy Symposium</span><em>Talk</em></li>
-        </ol>
-      </div>
-    </section>
-
-    <section id="awards" class="section shell" aria-labelledby="awards-title">
-      <header class="section-heading"><h2 id="awards-title">Recognition</h2></header>
-      <div class="section-content split-layout">
-        <div>
-          <h3 class="group-title">Selected awards</h3>
-          <ol class="plain-list">
-            <li><time>2025</time><span>Outstanding Graduate, Nanjing University</span></li>
-            <li class="priority-item"><time>2024</time><span>Special Prize, Dong Liang Scholarship, the highest student honor at NJU</span></li>
-            <li><time>2024</time><span>National Scholarship and Outstanding Student Exemplar, NJU</span></li>
-            <li><time>2022–2024</time><span>Elite Program Scholarship, three-time recipient</span></li>
-            <li><time>2023</time><span>Outstanding Volunteer, NJU</span></li>
-            <li><time>2022–2023</time><span>People's Scholarship, two-time recipient</span></li>
-            <li><time>2022</time><span>NAOC Scholarship and Zheng Gang Elite Scholarship</span></li>
-          </ol>
-        </div>
-        <div>
-          <h3 class="group-title">Outreach and leadership</h3>
-          <ol class="plain-list">
-            <li><time>2023–2024</time><span>Chairman, Student Union of NJU Astronomy</span></li>
-            <li><time>2023</time><span>Astronomy outreach in a mountain village in Yunnan</span></li>
-            <li><time>2022–2023</time><span>Minister, Student Union of NJU Astronomy</span></li>
-            <li><time>2021–2025</time><span>Volunteer guide, Nanjing University Astronomical Observatory</span></li>
-            <li><time>2021–2025</time><span>Class Secretary, NJU Astronomy Class of 2021</span></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <section id="cv" class="cv-note shell" aria-labelledby="cv-title">
-      <div><h2 id="cv-title">Curriculum Vitae</h2><p>The complete publication, proposal, observing, award, and service record.</p></div>
-      <a href="Shouyi_CV.pdf" target="_blank" rel="noopener">Open PDF CV</a>
-    </section>
-  </main>
-
-  <footer id="contact" class="site-footer">
-    <div class="shell footer-inner">
-      <p><strong>Shouyi Wang</strong><br>Department of Astronomy, Peking University</p>
-      <p><a href="mailto:sywang0302@gmail.com">sywang0302@gmail.com</a><br>Last updated October 2026</p>
+  <footer class="site-footer">
+    <div class="site-container">
+      <p>© 2026 Shouyi Wang · Updated <time datetime="2026-11">November 2026</time></p>
+      <p>Layout based on <a href="https://academicpages.github.io/">AcademicPages</a> and <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/">Minimal Mistakes</a>.</p>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>

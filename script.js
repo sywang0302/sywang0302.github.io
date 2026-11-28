@@ -1,27 +1,17 @@
-const menuButton = document.querySelector('.menu-button');
-const navigation = document.querySelector('#site-nav');
+// Send bookmarks from the old single-page layout to their new pages.
+const sectionPages = new Map([
+  ['#education', 'cv/index.html#education'],
+  ['#research', 'research/index.html#research'],
+  ['#publications', 'publications/index.html#publications'],
+  ['#experience', 'cv/index.html#experience'],
+  ['#awards', 'cv/index.html#awards'],
+  ['#cv', 'cv/index.html#cv']
+]);
 
-function closeMenu() {
-  document.body.classList.remove('nav-open');
-  menuButton?.setAttribute('aria-expanded', 'false');
+function openMovedSection() {
+  const page = sectionPages.get(window.location.hash);
+  if (page) window.location.replace(new URL(page, window.location.href));
 }
 
-menuButton?.addEventListener('click', () => {
-  const isOpen = document.body.classList.toggle('nav-open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-});
-
-navigation?.addEventListener('click', (event) => {
-  if (event.target.closest('a')) closeMenu();
-});
-
-document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') {
-    closeMenu();
-    menuButton?.focus();
-  }
-});
-
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 640) closeMenu();
-});
+openMovedSection();
+window.addEventListener('hashchange', openMovedSection);
